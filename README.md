@@ -106,17 +106,54 @@ Estimated annual self-sufficiency based on rounded figures:
 7. Interpreted energy flow, specific yield, and system performance ratio.
 
 ## Screenshots and Project Files
+## Simulation Screenshots and Technical Design
 
-The following **original PV*SOL screenshots** will be added to this repository:
+The following screenshots were captured from the original PV*SOL simulation project.
 
-- Annual energy-performance overview
-- Electrical system schematic
-- Energy-flow diagram
-- 3D rooftop module layout
-- DC cable plan and detailed cable list
-- Inverter configuration and configuration-check screen
+### 1. 3D Rooftop PV System Design
+![3D rooftop solar PV layout](01_3D_Rooftop_Layout.png)
 
-The original PV*SOL project and report may be added after a final review and removal of any personal or licensed third-party material.
+3D modeling of the residential building, 12 photovoltaic modules, roof geometry, and nearby shading objects.
+
+### 2. Electrical System Schematic
+![Electrical system schematic](02_Electrical_System_Schematic.png)
+
+Grid-connected system configuration with two six-module strings and a three-phase inverter.
+
+### 3. Inverter and MPPT Configuration
+![Inverter and MPPT configuration](03_Inverter_MPPT_String_Configuration.png)
+
+Solis S5-GR3P5K inverter configuration with two independent MPPT inputs.
+
+### 4. DC Cable Routing
+![DC cable layout](04_DC_Cable_Layout.png)
+
+DC cable routing across the rooftop photovoltaic array.
+
+### 5. DC Cable Sizing and Losses
+![DC cable list](05_DC_Cable_List.png)
+
+Copper conductors with a 4 mm² cross-section and a calculated DC cable loss of 1.05%.
+
+### 6. Annual Energy Simulation
+![Annual PV simulation results](06_Annual_Simulation_Results.png)
+
+Simulated annual electricity generation of approximately 10,097 kWh and a performance ratio of 87.3%.
+
+### 7. Energy Flow Analysis
+![Annual energy flow diagram](07_Energy_Flow_Diagram.png)
+
+Annual electricity generation, on-site consumption, grid import, and grid export.
+
+### 8. Inverter Configuration Check
+![PV inverter configuration check](08_Inverter_Configuration_Check.png)
+
+PV*SOL configuration check showing a 6 kWp PV array, a 5 kW inverter, and a DC/AC sizing ratio of 1.20.
+
+**Technical note:** PV*SOL software validation is not equivalent to independent equipment certification or approval for physical installation.
+
+The original PV*SOL project file and technical report may be added after final review.
+
 
 ## Limitations and Next Steps
 
